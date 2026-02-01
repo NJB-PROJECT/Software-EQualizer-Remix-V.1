@@ -1,0 +1,6 @@
+PyQt6
+numpy
+scipy
+sounddevice
+pydub
+pyinstaller
